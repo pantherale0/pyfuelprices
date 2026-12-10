@@ -100,6 +100,11 @@ async def main():
                 PROP_AREA_LONG: 12.489388,
                 PROP_AREA_RADIUS: 15.0  # Italy
             },
+            {
+                PROP_AREA_LAT: -33.437778,
+                PROP_AREA_LONG: -70.650278,
+                PROP_AREA_RADIUS: 3.0  # Chile
+            },
         ],
         "country_code": ""
     }
@@ -203,6 +208,19 @@ async def main():
             radius=5.0,
             fuel_type="Gasolio"
         )) #Italy (MISE)
+
+        _LOGGER.info("Chile test...")
+        for loc in await data.find_fuel_locations_from_point(
+            coordinates=(-33.437778, -70.650278),
+            radius=3.0
+        ):
+            _LOGGER.info("Found location: %s", loc)
+
+        _LOGGER.info("Fuels test (Chile): %s", await data.find_fuel_from_point(
+            coordinates=(-33.437778, -70.650278),
+            radius=3.0,
+            fuel_type="93"
+        )) #Chile (Bencina en Linea)
 
         await asyncio.sleep(15)
 

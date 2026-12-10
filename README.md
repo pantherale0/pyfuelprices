@@ -36,6 +36,7 @@ Sources used to provide data for this module include:
 - BR: GasPass - Via proxy service hosted at https://gaspassproxy2-dhf8a6aphxbng9g4.brazilsouth-01.azurewebsites.net (you can host this yourself too)
 - CA: GasBuddy (https://www.gasbuddy.com/) - Use US data source below to access.
 - CH: Comparis (https://www.comparis.ch/benzin-preise)
+- CL: Bencina en Línea (https://www.bencinaenlinea.cl/) - official CNE data, prices in CLP
 - DE: TankerKoenig (https://tankerkoenig.de/)
 - GB: Fuel Finder (https://www.gov.uk/guidance/access-the-latest-fuel-prices-and-forecourt-data-via-api-or-email) - requires your own API client ID and secret and a UK IP address, PetrolPrices (https://www.petrolprices.com/), Costco, PodPoint Public Charges
 - GR: FuelGR (https://fuelgr.gr/)
