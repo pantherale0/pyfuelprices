@@ -47,6 +47,11 @@ Sources used to provide data for this module include:
 - SI: Goriva (https://goriva.si/)
 - US: GasBuddy (https://www.gasbuddy.com/)
 
+ANWB Onderweg (`anwbonderweg`) is disabled because its anonymous feed can
+return adjusted prices (see [#117](https://github.com/pantherale0/pyfuelprices/issues/117)).
+Existing configurations using ANWB will no longer receive ANWB stations or prices.
+Select another provider where available; there is no automatic fallback.
+
 ## Development
 
 ```bash

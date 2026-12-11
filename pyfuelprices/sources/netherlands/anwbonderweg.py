@@ -1,6 +1,5 @@
-"""Official ANWB onderweg Fuel Data Source."""
+"""ANWB Onderweg fuel data source (disabled pending a reliable feed)."""
 
-# This is an official data source for Home Assistant users from Finelly
 import logging
 
 from geopy import (
@@ -33,6 +32,10 @@ class ANWBOnderwegDataSource(Source):
 
     provider_name="anwbonderweg"
     location_cache: dict[str, FuelLocation] = {}
+    # Anonymous responses can contain adjusted prices (see issue #117).
+    # Keep the provider ID for existing configs, but don't load or offer it.
+    enabled = False
+    available_for_setup = False
     auto_country_mapping = False
 
     @staticmethod
