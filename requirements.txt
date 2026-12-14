@@ -1,5 +1,5 @@
 aiohttp>=3.14.5
-curl_cffi>=0.17.0
+curl_cffi>=0.17.1
 geopy==2.5.0
 xmltodict
 voluptuous
